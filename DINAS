@@ -1,5 +1,5 @@
 --[[
-    DINAS PROJECT | INTEGRATED VERSION (ESP + AIMBOT + TELEPORT)
+    3ze PROJECT | INTEGRATED VERSION (ESP + AIMBOT + TELEPORT)
 ]]
 
 local LibraryUrl = "https://raw.githubusercontent.com/Vovabro46/trash/refs/heads/main/Test.lua"
@@ -323,8 +323,8 @@ RunService.Heartbeat:Connect(function()
 end)
 
 -- // MAIN LIBRARY GENERATION //
-Library:Watermark("DINAS PROJECT | V 1.0")
-local Window = Library:Window("DINAS PROJECT")
+Library:Watermark("3ze PROJECT | V 1.0")
+local Window = Library:Window("3ze PROJECT")
 
 Window:Section("Main")
 
@@ -611,7 +611,7 @@ UISettings:AddToggle({
 
 UISettings:AddTextbox({
     Title = "Watermark Text",
-    Default = "DINAS PROJECT | V 1.0",
+    Default = "3ze PROJECT | V 1.0",
     Placeholder = "Enter text...",
     ClearOnFocus = false,
     Callback = function(Value) Library.WatermarkSettings.Text = Value end
@@ -620,7 +620,7 @@ UISettings:AddTextbox({
 UISettings:AddButton({
     Title = "Unload / Destroy UI",
     Callback = function()
-        local gui = game:GetService("CoreGui"):FindFirstChild("DINAS PROJECT")
+        local gui = game:GetService("CoreGui"):FindFirstChild("3ze PROJECT")
         local water = game:GetService("CoreGui"):FindFirstChild("Watermark")
         if gui then gui:Destroy() end
         if water then water:Destroy() end
